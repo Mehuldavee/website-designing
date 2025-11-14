@@ -1,0 +1,113 @@
+<!-- Task - 1: Build a responsive webpage that includes: 
+o A navigation bar. 
+o A content section with two columns. 
+o A footer. 
+ 
+Additional Requirements: 
+ 
+o Use media queries to make the webpage responsive for mobile devices. 
+o On smaller screens (below 768px), stack the columns vertically. 
+o Adjust the font sizes and padding to improve readability on mobile. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Webpage</title>
+  <style>
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 20px;
+      background: black
+    }
+
+    
+    nav {
+      background:  green;
+      color: white;
+      padding: 16px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    
+    .content {
+      display: flex;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .column {
+      border: 1px solid gray;
+      background: white;
+      padding: 30px;
+      border-radius: 5px;
+      color:  darkslateblue;
+    }
+
+    
+    footer {
+      background: orange;
+      color: white;
+      text-align: center;
+      padding: 16px;
+      margin-top: 50px;
+    }
+
+    
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+      }
+
+      nav, .column, footer {
+        padding: 15px;
+        font-size: 16px;
+      }
+
+      nav a {
+        display: block; 
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav>
+    <a href="@123">Home</a>
+    <a href="@123">About</a>
+    <a href="@123">Contact</a>
+  </nav>
+
+
+  <section class="content">
+    <div class="column">
+      <h2>Column One</h2>
+      <p>This is the first column of content. On smaller screens, it will stack vertically.</p>
+    </div>
+    <div class="column">
+      <h2>Column Two</h2>
+      <p>This is the second column. On smaller screens, it will stack vertically.</p>
+    </div>
+  </section>
+  <footer>
+     Responsive Webpage.
+  </footer>
+
+</body>
+</html>
